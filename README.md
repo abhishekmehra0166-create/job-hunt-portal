@@ -1,5 +1,37 @@
 # Job Hunt — MERN Stack Job Portal
 
+## My Contribution
+
+Role: Frontend Developer (Candidate Module)
+
+I worked on the frontend development of the Candidate Module in this MERN Stack Job Portal project.
+
+### Pages Developed by Me
+
+- Candidate Dashboard
+- Candidate Profile Page
+- My Applications Page
+- Saved Jobs Page
+- Notifications Page
+- Settings Page
+
+### Responsibilities
+
+- Developed React.js user interfaces
+- Integrated frontend with backend APIs
+- Managed application state
+- Implemented responsive design
+- Created reusable UI components
+- Improved user experience and navigation
+
+### Technologies Used
+
+- React.js
+- Redux Toolkit
+- JavaScript
+- HTML
+- CSS
+- Axios
 A full-featured job portal (Naukri/Indeed/LinkedIn Jobs inspired) built with MongoDB, Express, React, and Node — no TypeScript, no Next.js, no Docker, REST APIs only.
 
 ## ✅ Status: Complete, single-pass build
